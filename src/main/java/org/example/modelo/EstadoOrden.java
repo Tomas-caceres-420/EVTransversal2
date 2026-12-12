@@ -1,6 +1,5 @@
 package org.example.modelo;
 
-// C6 - Lista cerrada de estados, en orden estricto.
 public enum EstadoOrden {
     INGRESADA("Ingresada"),
     EN_DIAGNOSTICO("En diagnostico"),
@@ -17,7 +16,6 @@ public enum EstadoOrden {
         return texto;
     }
 
-    // Devuelve el estado que sigue en el flujo. Si ya es el ultimo, devuelve null.
     public EstadoOrden siguiente() {
         if (this == INGRESADA) {
             return EN_DIAGNOSTICO;
