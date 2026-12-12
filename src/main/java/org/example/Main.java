@@ -4,7 +4,6 @@ import org.example.excepciones.ValidacionException;
 import org.example.modelo.EstadoOrden;
 import org.example.servicio.Validador;
 
-// ETAPA 1: solo probamos las validaciones y los estados.
 public class Main {
 
     public static void main(String[] args) {
